@@ -1,5 +1,19 @@
+For Beginners:
+
 Programming Basics - https://www.khanacademy.org/computing/computer-programming
+
+Learn Programming - https://www.codecademy.com/
+
+
+
+Documentation for different languages:
 
 Learning Python - https://www.learnpython.org/
 
-Learn Programming - https://www.codecademy.com/
+https://www.mathworks.com/help/matlab/
+
+https://www.ruby-lang.org/en/documentation/
+
+https://www.cplusplus.com/doc/
+
+https://www.fortran90.org/
