@@ -11,3 +11,11 @@ Cool Science Experiments - https://www.youtube.com/channel/UC1VLQPn9cYSqx8plbk9R
 The Engineering Mindset - https://www.youtube.com/channel/UCk0fGHsCEzGig-rSzkfCjMw
 
 Ham Radio - https://www.youtube.com/user/RadioHamGuy/featured
+
+Parts
+digikey
+arrow electronics
+sparkfun
+polulu
+adafruit
+jlcPCB
