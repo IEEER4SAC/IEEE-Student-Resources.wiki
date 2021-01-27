@@ -17,4 +17,8 @@ https://www.cplusplus.com/doc/
 
 https://reference.wolfram.com/language/ref/menuitem/DocumentationCenter.html
 
+https://verilogams.com/
+
+https://vhdlguide.readthedocs.io/en/latest/
+
 https://www.fortran90.org/
