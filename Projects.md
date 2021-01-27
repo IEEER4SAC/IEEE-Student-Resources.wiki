@@ -13,9 +13,15 @@ The Engineering Mindset - https://www.youtube.com/channel/UCk0fGHsCEzGig-rSzkfCj
 Ham Radio - https://www.youtube.com/user/RadioHamGuy/featured
 
 Parts
+
 digikey
+
 arrow electronics
+
 sparkfun
+
 polulu
+
 adafruit
+
 jlcPCB
