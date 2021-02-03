@@ -1,4 +1,4 @@
-**Arduino **
+**Arduino**
 
 Arduino Website - https://www.arduino.cc/
 
