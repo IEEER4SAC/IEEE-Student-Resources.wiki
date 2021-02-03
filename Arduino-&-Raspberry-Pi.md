@@ -14,4 +14,4 @@
 
 [Raspberry Pi Tutorials](https://all3dp.com/1/best-raspberry-pi-projects/) - Simple projects for beginners to do with Raspberry Pi.
 
-[The smallest Pi!](https://www.raspberrypi.org/products/raspberry-pi-pico/) - This shows the smallest Raspberry Pi they make that is very versatile.
+[The Smallest Pi!](https://www.raspberrypi.org/products/raspberry-pi-pico/) - This shows the smallest Raspberry Pi they make that is very versatile.
