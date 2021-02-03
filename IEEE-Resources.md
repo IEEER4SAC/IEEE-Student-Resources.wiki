@@ -1,11 +1,13 @@
-[IEEE Global](https://www.ieee.org/) - 
+[IEEE Global Website](https://www.ieee.org/) - IEEE's main website.
 
-[IEEE Region 4 Website](https://ewh.ieee.org/reg/4/index.php) - 
+[IEEE Region 4 Website](https://ewh.ieee.org/reg/4/index.php) - The website for Region 4.
 
-[IEEE Region 4 Student Activities Committee Website](https://site.ieee.org/r4-sac/)
+[IEEE Region 4 Student Activities Committee Website](https://site.ieee.org/r4-sac/) - The website for Region 4 Student Activities.
 
-[IEEE YP](https://yp.ieee.org/)
+[IEEE vTools](https://site.ieee.org/vtools/) - The website for Student Branch Annual Reporting, Student Branch Officer Reports, and finding IEEE Events.
 
-[IEEE Resources](https://www.ieee.org/communities/ieee-resource-centers.html)
+[IEEE Young Professionals](https://yp.ieee.org/) - The website for IEEE Young Professionals.
 
-[IEEE For Students](https://students.ieee.org/)
+[IEEE Resource Center](https://www.ieee.org/communities/ieee-resource-centers.html) - The IEEE Resource Center.
+
+[IEEE Students Website](https://students.ieee.org/) - The IEEE Students Website.
