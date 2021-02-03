@@ -1,9 +1,8 @@
 For Beginners:
 
-Programming Basics - https://www.khanacademy.org/computing/computer-programming
+[Khan Academy Programming Basics](https://www.khanacademy.org/computing/computer-programming)
 
-Learn Programming - https://www.codecademy.com/
-
+[Code Academy Learn Programming](https://www.codecademy.com/)
 
 Documentation for different languages:
 
