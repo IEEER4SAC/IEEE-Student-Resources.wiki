@@ -1,4 +1,4 @@
-**IEEE Resources Links**
+**IEEE Resource Links**
 
 [IEEE Global Website](https://www.ieee.org/) - IEEE's main website.
 
