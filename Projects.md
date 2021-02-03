@@ -1,9 +1,3 @@
-Components:
-
-Basic Electronic Components - https://www.makerspaces.com/basic-electronics/
-
-Analog Components - https://www.analog.com/en/education/education-library/linear-circuit-design-handbook.html
-
 Projects:
 
 Applied Science - https://www.youtube.com/user/bkraz333
@@ -20,16 +14,20 @@ The Engineering Mindset - https://www.youtube.com/channel/UCk0fGHsCEzGig-rSzkfCj
 
 Ham Radio - https://www.youtube.com/user/RadioHamGuy/featured
 
-Parts
+Components:
 
-digikey
+Basic Electronic Components - https://www.makerspaces.com/basic-electronics/
 
-arrow electronics
+Analog Components - https://www.analog.com/en/education/education-library/linear-circuit-design-handbook.html
 
-sparkfun
+digikey - https://www.digikey.com/
 
-polulu
+arrow electronics - https://www.arrow.com/
 
-adafruit
+sparkfun - https://www.sparkfun.com/
 
-jlcPCB
+polulu - https://www.pololu.com/
+
+adafruit - https://www.adafruit.com/
+
+jlcPCB - https://jlcpcb.com/
