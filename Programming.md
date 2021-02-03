@@ -4,7 +4,7 @@
 
 [Code Academy Learn Programming](https://www.codecademy.com/)
 
-**Documentation for different languages**
+**Language Documentation**
 
 [Python](https://www.learnpython.org/)
 
