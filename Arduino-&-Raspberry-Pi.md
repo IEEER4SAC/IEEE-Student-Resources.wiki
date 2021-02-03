@@ -1,10 +1,10 @@
 **Arduino**
 
-[Arduino Website](https://www.arduino.cc/) - The OG arduino website 
+[Arduino Website](https://www.arduino.cc/) - The official Arduino website.
 
-What is Arduino - https://www.makerspaces.com/arduino-uno-tutorial-beginners/
+[What is Arduino](https://www.makerspaces.com/arduino-uno-tutorial-beginners/) - Goes over the basics of Arduino and the board itself.
 
-Arduino Tutorials - https://www.instructables.com/Arduino-Projects/
+[Arduino Tutorials](https://www.instructables.com/Arduino-Projects/) - Simple projects for beginners to do with Arduino
 
 **Raspberry Pi**
 
