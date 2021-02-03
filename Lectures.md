@@ -23,3 +23,9 @@ Components:
 Basic Electronic Components - https://www.makerspaces.com/basic-electronics/
 
 Analog Components - https://www.analog.com/en/education/education-library/linear-circuit-design-handbook.html
+
+Testing:
+
+Basics of Testing - https://testguy.net/content/296-Test-Equipment-101-The-Basics-of-Electrical-Testing
+
+Using Oscilloscopes - https://www.instructables.com/Oscilloscope-How-To/
