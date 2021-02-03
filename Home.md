@@ -8,10 +8,10 @@ If there are resources that you would like but do not see, please feel free to r
 
 Follow IEEE Region 4 SAC on social media!
 
-https://twitter.com/ieeer4
+[Twitter](https://twitter.com/ieeer4)
 
-https://www.linkedin.com/company/ieeer4sac/
+[LinkedIn](https://www.linkedin.com/company/ieeer4sac/)
 
-https://www.instagram.com/ieeer4/
+[Instagram](https://www.instagram.com/ieeer4/)
 
-https://www.youtube.com/channel/UCNh9zKv68Uced7kYFw50trg
+[YouTube](https://www.youtube.com/channel/UCNh9zKv68Uced7kYFw50trg)
