@@ -16,10 +16,6 @@ Ham Radio - https://www.youtube.com/user/RadioHamGuy/featured
 
 Components:
 
-Basic Electronic Components - https://www.makerspaces.com/basic-electronics/
-
-Analog Components - https://www.analog.com/en/education/education-library/linear-circuit-design-handbook.html
-
 digikey - https://www.digikey.com/
 
 arrow electronics - https://www.arrow.com/
