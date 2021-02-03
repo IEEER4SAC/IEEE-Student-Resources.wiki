@@ -1,29 +1,29 @@
-Project Ideas:
+**Project Ideas:**
 
-Applied Science - https://www.youtube.com/user/bkraz333
+[Applied Science](https://www.youtube.com/user/bkraz333)
 
-Digital Electronics - https://eater.net/
+[Digital Electronics](https://eater.net/)
 
-Electronics - https://www.youtube.com/user/greatscottlab
+[Electronics](https://www.youtube.com/user/greatscottlab)
 
-More Electronics - https://www.youtube.com/user/w2aew
+[More Electronics](https://www.youtube.com/user/w2aew)
 
-Cool Science Experiments - https://www.youtube.com/channel/UC1VLQPn9cYSqx8plbk9RxxQ
+[Cool Science Experiments](https://www.youtube.com/channel/UC1VLQPn9cYSqx8plbk9RxxQ)
 
-The Engineering Mindset - https://www.youtube.com/channel/UCk0fGHsCEzGig-rSzkfCjMw
+[The Engineering Mindset](https://www.youtube.com/channel/UCk0fGHsCEzGig-rSzkfCjMw)
 
-Ham Radio - https://www.youtube.com/user/RadioHamGuy/featured
+[Ham Radio](https://www.youtube.com/user/RadioHamGuy/featured)
 
-Components:
+**Components:**
 
-digikey - https://www.digikey.com/
+[Digikey](https://www.digikey.com/)
 
-arrow electronics - https://www.arrow.com/
+[Arrow Electronics](https://www.arrow.com/)
 
-sparkfun - https://www.sparkfun.com/
+[Sparkfun](https://www.sparkfun.com/)
 
-polulu - https://www.pololu.com/
+[Pololu](https://www.pololu.com/)
 
-adafruit - https://www.adafruit.com/
+[Adafruit](https://www.adafruit.com/)
 
-jlcPCB - https://jlcpcb.com/
+[JLCPCB](https://jlcpcb.com/)
