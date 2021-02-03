@@ -4,7 +4,7 @@
 
 [IEEE Region 4 Student Activities Committee Website](https://site.ieee.org/r4-sac/) - The website for Region 4 Student Activities.
 
-[IEEE vTools](https://site.ieee.org/vtools/) - The website for Student Branch Annual Reporting, Student Branch Officer Reports, and finding IEEE Events.
+[IEEE vTools](https://site.ieee.org/vtools/) - The website for Student Branch Annual Reporting, Student Branch Officer Reporting, and finding IEEE Events.
 
 [IEEE Young Professionals](https://yp.ieee.org/) - The website for IEEE Young Professionals.
 
