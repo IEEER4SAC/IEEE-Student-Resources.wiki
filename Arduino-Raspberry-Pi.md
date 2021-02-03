@@ -12,4 +12,4 @@ What is Raspberry Pi - https://www.zdnet.com/article/what-is-the-raspberry-pi-4-
 
 Raspberry Pi Tutorials - https://all3dp.com/1/best-raspberry-pi-projects/
 
-https://www.raspberrypi.org/products/raspberry-pi-pico/
+The smallest Pi! https://www.raspberrypi.org/products/raspberry-pi-pico/
