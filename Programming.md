@@ -2,7 +2,7 @@
 
 [Khan Academy Programming Basics](https://www.khanacademy.org/computing/computer-programming) - a beginner programming course on Khan Academy.
 
-[Code Academy Learn Programming](https://www.codecademy.com/) - a beginner programming course on Code Acadmey.
+[Code Academy Learn Programming](https://www.codecademy.com/) - a beginner programming course on Code Academy.
 
 **Language Documentation**
 
