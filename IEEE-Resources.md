@@ -1,4 +1,4 @@
-Global IEEE - https://www.ieee.org/
+[IEEE Global](https://www.ieee.org/) - https://www.ieee.org/
 
 IEEE R4 - https://ewh.ieee.org/reg/4/index.php
 
