@@ -1,10 +1,10 @@
-**For Beginners:**
+**For Beginners**
 
 [Khan Academy Programming Basics](https://www.khanacademy.org/computing/computer-programming)
 
 [Code Academy Learn Programming](https://www.codecademy.com/)
 
-**Documentation for different languages:**
+**Documentation for different languages**
 
 [Python](https://www.learnpython.org/)
 
