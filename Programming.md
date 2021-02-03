@@ -6,18 +6,18 @@ For Beginners:
 
 Documentation for different languages:
 
-Learning Python - https://www.learnpython.org/
+[Python](https://www.learnpython.org/)
 
-https://www.mathworks.com/help/matlab/
+[MATLAB](https://www.mathworks.com/help/matlab/)
 
-https://www.ruby-lang.org/en/documentation/
+[Ruby](https://www.ruby-lang.org/en/documentation/)
 
-https://www.cplusplus.com/doc/
+[C++](https://www.cplusplus.com/doc/)
 
-https://reference.wolfram.com/language/ref/menuitem/DocumentationCenter.html
+[Mathematica](https://reference.wolfram.com/language/ref/menuitem/DocumentationCenter.html)
 
-https://verilogams.com/
+[Verilog](https://verilogams.com/)
 
-https://vhdlguide.readthedocs.io/en/latest/
+[VHDL](https://vhdlguide.readthedocs.io/en/latest/)
 
-https://www.fortran90.org/
+[Fortran](https://www.fortran90.org/)
