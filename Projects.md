@@ -1,4 +1,4 @@
-Projects:
+Project Ideas:
 
 Applied Science - https://www.youtube.com/user/bkraz333
 
