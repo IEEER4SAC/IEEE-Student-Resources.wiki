@@ -1,33 +1,33 @@
 Class Lectures: 
 
-[Basic Circuits](https://www.youtube.com/playlist?list=PL8kq5qsK0cc42p-m3eGHiuCi3Xr_ORv9W) - 
+[Basic Circuits](https://www.youtube.com/playlist?list=PL8kq5qsK0cc42p-m3eGHiuCi3Xr_ORv9W) - A set of lectures that covers basic circuits.
 
-[More Circuits](https://www.allaboutcircuits.com/textbook/) - 
+[More Circuits](https://www.allaboutcircuits.com/textbook/) - A set of lectures that covers AC circuits, DC circuits and semiconductors. 
 
-[Micro Circuits I](https://www.youtube.com/playlist?list=PL7qUW0KPfsIIOPOKL84wK_Qj9N7gvJX6v) - 
+[Micro Circuits I](https://www.youtube.com/playlist?list=PL7qUW0KPfsIIOPOKL84wK_Qj9N7gvJX6v) - A set of lectures that covers material such as diodes, transistors and opamps. 
 
-[Micro Circuits II](https://www.youtube.com/playlist?list=PLiDoPUX9nLkIw9EnIv_3K19wlcyJ6msYd) - 
+[Micro Circuits II](https://www.youtube.com/playlist?list=PLiDoPUX9nLkIw9EnIv_3K19wlcyJ6msYd) - A set of lectures that covers material such as current mirrors, frequency response and feedback.
 
-[Control Systems](https://www.youtube.com/playlist?list=PLWPirh4EWFpGpH_Rb6Q4iQ6vGGRA6MORZ) - 
+[Control Systems](https://www.youtube.com/playlist?list=PLWPirh4EWFpGpH_Rb6Q4iQ6vGGRA6MORZ) - A set of lectures that covers material based on control systems theory 
 
-[Communication Systems](https://www.youtube.com/watch?v=aIFUknI3aZU&list=PLiF-6iXXcQqeHimqEPBLjo8epzgv7hcPk) - 
+[Communication Systems](https://www.youtube.com/watch?v=aIFUknI3aZU&list=PLiF-6iXXcQqeHimqEPBLjo8epzgv7hcPk) - A set of lectures that covers material based on communication systems theory 
 
 Online Courses:
 
-[Harvard](https://online-learning.harvard.edu/catalog/free) - 
+[Harvard](https://online-learning.harvard.edu/catalog/free) - Free courses offered by Harvard for all majors.
 
-[MIT](https://ocw.mit.edu/index.htm) - 
+[MIT](https://ocw.mit.edu/index.htm) - Free courses offered by MIT for all majors.
 
-[Stanford](https://online.stanford.edu/free-courses) - 
+[Stanford](https://online.stanford.edu/free-courses) - Free courses offered by Stanfordfor all majors.
 
 Components:
 
-Basic Electronic Components - https://www.makerspaces.com/basic-electronics/
+[Basic Electronic Components](https://www.makerspaces.com/basic-electronics/) - An article that contains information on basic electronic components and how they work.
 
-Analog Components - https://www.analog.com/en/education/education-library/linear-circuit-design-handbook.html
+[Analog Components](https://www.analog.com/en/education/education-library/linear-circuit-design-handbook.html) - A book that contains information on analog components.
 
 Testing:
 
-Basics of Testing - https://testguy.net/content/296-Test-Equipment-101-The-Basics-of-Electrical-Testing
+[Basics of Testing](https://testguy.net/content/296-Test-Equipment-101-The-Basics-of-Electrical-Testing) - An article that contains information on different types of tools used for electrical testing.
 
-Using Oscilloscopes - https://www.instructables.com/Oscilloscope-How-To/
+[Using Oscilloscopes](https://www.instructables.com/Oscilloscope-How-To/) - An article that contains information on oscilloscopes and how they work.
