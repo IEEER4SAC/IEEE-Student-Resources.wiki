@@ -1,10 +1,12 @@
+**Arduino **
+
 Arduino Website - https://www.arduino.cc/
 
 What is Arduino - https://www.makerspaces.com/arduino-uno-tutorial-beginners/
 
 Arduino Tutorials - https://www.instructables.com/Arduino-Projects/
 
-Rasberry Pi
+**Raspberry Pi**
 
 Raspberry Pi Site - https://www.raspberrypi.org/
 
