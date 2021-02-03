@@ -1,3 +1,9 @@
+Components:
+Basic Electronic Components - https://www.makerspaces.com/basic-electronics/
+
+Analog Components - https://www.analog.com/en/education/education-library/linear-circuit-design-handbook.html
+
+Projects:
 Applied Science - https://www.youtube.com/user/bkraz333
 
 Digital Electronics - https://eater.net/
