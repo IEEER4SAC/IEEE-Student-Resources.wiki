@@ -1,22 +1,24 @@
-[Basic Circuits](https://www.youtube.com/playlist?list=PL8kq5qsK0cc42p-m3eGHiuCi3Xr_ORv9W)
+Class Lectures: 
 
-[More Circuits](https://www.allaboutcircuits.com/textbook/)
+[Basic Circuits](https://www.youtube.com/playlist?list=PL8kq5qsK0cc42p-m3eGHiuCi3Xr_ORv9W) - 
 
-[Micro Circuits I](https://www.youtube.com/playlist?list=PL7qUW0KPfsIIOPOKL84wK_Qj9N7gvJX6v)
+[More Circuits](https://www.allaboutcircuits.com/textbook/) - 
 
-[Micro Circuits II](https://www.youtube.com/playlist?list=PLiDoPUX9nLkIw9EnIv_3K19wlcyJ6msYd)
+[Micro Circuits I](https://www.youtube.com/playlist?list=PL7qUW0KPfsIIOPOKL84wK_Qj9N7gvJX6v) - 
 
-[Control Systems](https://www.youtube.com/playlist?list=PLWPirh4EWFpGpH_Rb6Q4iQ6vGGRA6MORZ)
+[Micro Circuits II](https://www.youtube.com/playlist?list=PLiDoPUX9nLkIw9EnIv_3K19wlcyJ6msYd) - 
 
-[Communication Systems](https://www.youtube.com/watch?v=aIFUknI3aZU&list=PLiF-6iXXcQqeHimqEPBLjo8epzgv7hcPk)
+[Control Systems](https://www.youtube.com/playlist?list=PLWPirh4EWFpGpH_Rb6Q4iQ6vGGRA6MORZ) - 
 
-Online Courses
+[Communication Systems](https://www.youtube.com/watch?v=aIFUknI3aZU&list=PLiF-6iXXcQqeHimqEPBLjo8epzgv7hcPk) - 
 
-[Harvard](https://online-learning.harvard.edu/catalog/free)
+Online Courses:
 
-[MIT](https://ocw.mit.edu/index.htm)
+[Harvard](https://online-learning.harvard.edu/catalog/free) - 
 
-[Stanford](https://online.stanford.edu/free-courses)
+[MIT](https://ocw.mit.edu/index.htm) - 
+
+[Stanford](https://online.stanford.edu/free-courses) - 
 
 Components:
 
