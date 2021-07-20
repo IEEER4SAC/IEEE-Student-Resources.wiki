@@ -22,12 +22,12 @@
 
 **Components**
 
-[Basic Electronic Components](https://www.makerspaces.com/basic-electronics/) - An article that contains information on basic electronic components and how they work.
+[Basic Electronic Components](https://www.makerspaces.com/basic-electronics/) (Makerspace Intro To Basic Circuits) - An article that contains information on basic electronic components and how they work.
 
-[Analog Components](https://www.analog.com/en/education/education-library/linear-circuit-design-handbook.html) - A book that contains information on analog components.
+[Analog Components](https://www.analog.com/en/education/education-library/linear-circuit-design-handbook.html) (Analog Circuits Linear Circuits) - A book that contains information on analog components.
 
 **Testing**
 
-[Basics of Testing](https://testguy.net/content/296-Test-Equipment-101-The-Basics-of-Electrical-Testing) - An article that contains information on different types of tools used for electrical testing.
+[Basics of Testing](https://testguy.net/content/296-Test-Equipment-101-The-Basics-of-Electrical-Testing) (TestGuy Test Equipment 101) - An article that contains information on different types of tools used for electrical testing.
 
-[Using Oscilloscopes](https://www.instructables.com/Oscilloscope-How-To/) - An article that contains information on oscilloscopes and how they work.
+[Using Oscilloscopes](https://www.instructables.com/Oscilloscope-How-To/) (Instructables Circuits Oscilloscope How To) - An article that contains information on oscilloscopes and how they work.
