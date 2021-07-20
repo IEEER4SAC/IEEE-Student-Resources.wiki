@@ -1,16 +1,16 @@
 **Class Lectures**
 
-[Basic Circuits](https://www.youtube.com/playlist?list=PL8kq5qsK0cc42p-m3eGHiuCi3Xr_ORv9W) - A set of lectures that covers basic circuits.
+[Basic Circuits](https://www.youtube.com/playlist?list=PL8kq5qsK0cc42p-m3eGHiuCi3Xr_ORv9W) (Youtube Video Series) - A set of lectures that covers basic circuits.
 
-[More Circuits](https://www.allaboutcircuits.com/textbook/) - A set of lectures that covers AC circuits, DC circuits and semiconductors. Volume VI offers really good material that can be used as a workshop or project. 
+[More Circuits](https://www.allaboutcircuits.com/textbook/) (All About Circuits Website) - A set of lectures that covers AC circuits, DC circuits and semiconductors. Volume VI offers really good material that can be used as a workshop or project. 
 
-[Micro Circuits I](https://www.youtube.com/playlist?list=PL7qUW0KPfsIIOPOKL84wK_Qj9N7gvJX6v) - A set of lectures that covers material such as diodes, transistors and opamps. 
+[Micro Circuits I](https://www.youtube.com/playlist?list=PL7qUW0KPfsIIOPOKL84wK_Qj9N7gvJX6v) (Youtube Video Series) - A set of lectures that covers material such as diodes, transistors and opamps. 
 
-[Micro Circuits II](https://www.youtube.com/playlist?list=PLiDoPUX9nLkIw9EnIv_3K19wlcyJ6msYd) - A set of lectures that covers material such as current mirrors, frequency response and feedback.
+[Micro Circuits II](https://www.youtube.com/playlist?list=PLiDoPUX9nLkIw9EnIv_3K19wlcyJ6msYd) (Youtube Video Series) - A set of lectures that covers material such as current mirrors, frequency response and feedback.
 
-[Control Systems](https://www.youtube.com/playlist?list=PLWPirh4EWFpGpH_Rb6Q4iQ6vGGRA6MORZ) - A set of lectures that covers material based on control systems theory 
+[Control Systems](https://www.youtube.com/playlist?list=PLWPirh4EWFpGpH_Rb6Q4iQ6vGGRA6MORZ) (Youtube Video Series) - A set of lectures that covers material based on control systems theory 
 
-[Communication Systems](https://www.youtube.com/watch?v=aIFUknI3aZU&list=PLiF-6iXXcQqeHimqEPBLjo8epzgv7hcPk) - A set of lectures that covers material based on communication systems theory 
+[Communication Systems](https://www.youtube.com/watch?v=aIFUknI3aZU&list=PLiF-6iXXcQqeHimqEPBLjo8epzgv7hcPk) (Youtube Video Series) - A set of lectures that covers material based on communication systems theory 
 
 **Online Courses**
 
