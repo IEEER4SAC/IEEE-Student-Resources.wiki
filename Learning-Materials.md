@@ -14,11 +14,11 @@
 
 **Online Courses**
 
-[Harvard](https://online-learning.harvard.edu/catalog/free) - Free courses offered by Harvard for all majors.
+[Harvard](https://online-learning.harvard.edu/catalog/free) (Harvard Free Online Courses) - Free courses offered by Harvard for all majors.
 
-[MIT](https://ocw.mit.edu/index.htm) - Free courses offered by MIT for all majors.
+[MIT](https://ocw.mit.edu/index.htm) (MIT Open CourseWear) - Free courses offered by MIT for all majors.
 
-[Stanford](https://online.stanford.edu/free-courses) - Free courses offered by Stanfordfor all majors.
+[Stanford](https://online.stanford.edu/free-courses) (Standford Free Online Courses) - Free courses offered by Stanford for all majors.
 
 **Components**
 
