@@ -2,7 +2,7 @@
 
 [Basic Circuits](https://www.youtube.com/playlist?list=PL8kq5qsK0cc42p-m3eGHiuCi3Xr_ORv9W) - A set of lectures that covers basic circuits.
 
-[More Circuits](https://www.allaboutcircuits.com/textbook/) - A set of lectures that covers AC circuits, DC circuits and semiconductors. Volume VI offers material that can be used as a workshop or project. 
+[More Circuits](https://www.allaboutcircuits.com/textbook/) - A set of lectures that covers AC circuits, DC circuits and semiconductors. Volume VI offers really good material that can be used as a workshop or project. 
 
 [Micro Circuits I](https://www.youtube.com/playlist?list=PL7qUW0KPfsIIOPOKL84wK_Qj9N7gvJX6v) - A set of lectures that covers material such as diodes, transistors and opamps. 
 
